@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi everyone, I'm JessicaThomasMO26 ☕
 
-<!--
-**JessicaThomasMO26/JessicaThomasMO26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Software engineer.
 
-Here are some ideas to get you started:
+**Toolbox:** Perl, JavaScript & React, Haskell, Go & PostgreSQL, OCaml
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- ⚡ Enjoys astronomy
+- 🌱 Learning Spanish and Portuguese
+- 🔭 Currently building a local-first app
+
+### When I'm not coding
+
+- Never far from fantasy books
+- Will happily debate editor themes
+
+### Currently
+
+- 📚 Learning Zig and Scala
+- 📍 Around Winnipeg Canada
+- 🧪 Exploring open source
+
+_Have a good one!_
